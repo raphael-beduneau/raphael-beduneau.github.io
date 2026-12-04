@@ -235,3 +235,21 @@ footer{padding:44px 5vw;text-align:center;color:var(--muted);font:400 13px/1.6 v
   .tl-item::before,.tl-item::after{left:5px}
   .tl-date{text-align:left;padding:0 0 2px}
 }
+/* ---- Profil + Formations côte à côte ---- */
+.duo{
+  display:grid;grid-template-columns:1fr 1fr;gap:0 56px;align-items:start;
+  width:min(1100px,90vw);position:relative;left:50%;transform:translateX(-50%);
+}
+.duo section{padding:72px 0}
+.duo .cards.two{grid-template-columns:1fr}
+
+/* frise adaptée à la colonne : date au-dessus du titre, trait à gauche */
+.duo .tl-item{grid-template-columns:1fr;padding-left:26px}
+.duo .tl-item::before{left:5px;top:4px}
+.duo .tl-item::after{left:5px;top:calc(4px + 11px)}
+.duo .tl-date{text-align:left;padding:0 0 2px}
+
+@media (max-width:900px){
+  .duo{grid-template-columns:1fr;width:auto;left:0;transform:none}
+  .duo section{padding:52px 0}
+}
