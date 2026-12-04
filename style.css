@@ -60,6 +60,7 @@ a:hover{text-decoration:underline}
 
 /* ---- Hero ---- */
 .hero{max-width:880px;margin:0 auto;padding:clamp(64px,10vh,120px) 5vw 72px}
+.kicker::before{content:"";display:inline-block;width:1.4rem;height:1px;background:var(--accent);vertical-align:middle;margin-right:.6rem}
 .kicker{font:500 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 1.4rem}
 .hero h1{
   font-family:var(--serif);font-weight:400;font-size:clamp(3rem,9vw,6rem);
