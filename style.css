@@ -183,6 +183,35 @@ footer{padding:44px 5vw;text-align:center;color:var(--muted);font:400 13px/1.6 v
   .reveal{opacity:1;transform:none;transition:none}
 }
 
+/* ---- Formations : frise verticale ---- */
+#formations{padding:52px 0}
+.timeline{list-style:none;margin:1.6rem 0 0;padding:0}
+.tl-item{
+  position:relative;display:grid;grid-template-columns:120px 1fr;gap:0 40px;
+  padding-bottom:26px;
+}
+.tl-item:last-child{padding-bottom:0}
+
+/* point */
+.tl-item::before{
+  content:"";position:absolute;left:140px;top:.5rem;width:11px;height:11px;
+  transform:translateX(-50%);border-radius:50%;
+  background:var(--paper);border:2px solid var(--accent);
+}
+/* trait jusqu'au point suivant */
+.tl-item::after{
+  content:"";position:absolute;left:140px;top:calc(.5rem + 11px);bottom:-.5rem;width:1px;background:var(--line);
+}
+.tl-item:last-child::after{display:none}
+
+.tl-date{
+  text-align:right;padding-top:.15rem;
+  font:500 12px/1.6 var(--mono);letter-spacing:.04em;color:var(--accent);white-space:nowrap;
+}
+.tl-body h3{margin:0;font:500 1.15rem/1.3 var(--serif);letter-spacing:-.01em}
+.tl-body .org{margin:2px 0 6px;font-size:14px;color:var(--muted)}
+.tl-body p:not(.org){margin:0 0 4px;font-size:14.5px;line-height:1.55}
+
 /* Mobile */
 @media (max-width:760px){
   body{font-size:16px}
@@ -202,4 +231,7 @@ footer{padding:44px 5vw;text-align:center;color:var(--muted);font:400 13px/1.6 v
   table{min-width:0;font-size:14px}
   th,td{padding:10px}
   .actions .btn{flex:1 1 100%;justify-content:center}
+  .tl-item{grid-template-columns:1fr;padding-left:26px}
+  .tl-item::before,.tl-item::after{left:5px}
+  .tl-date{text-align:left;padding:0 0 2px}
 }
