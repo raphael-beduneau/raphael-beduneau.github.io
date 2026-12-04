@@ -125,16 +125,8 @@ ul.plain a{overflow-wrap:anywhere}
 .detail{margin:2px 0 0;color:var(--muted);font-size:13.5px;font-style:italic}
 
 /* ---- Entrées (formations, expériences, engagements) ---- */
-.entry{position:relative;padding-left:30px}
-.entry::before{
-  content:"";position:absolute;left:5px;top:32px;bottom:-14px;width:1px;background:var(--line);
-}
-.entry:last-of-type::before{bottom:auto;height:calc(100% - 32px)}
-.entry::after{
-  content:"";position:absolute;left:1px;top:28px;width:9px;height:9px;border-radius:50%;
-  background:var(--paper);border:2px solid var(--accent);
-}
-#exp .entry::after{border-color:var(--accent)}
+.entry{position:relative;padding-left:0}
+
 .card-head{display:flex;justify-content:space-between;gap:4px 24px;flex-wrap:wrap;padding-bottom:12px;margin-bottom:8px;border-bottom:1px solid var(--line)}
 .card-head h3,.card-head h4{margin:0}
 .card-head h3::before,.card-head h4::before{display:none}
@@ -186,6 +178,16 @@ ul.plain li .ic{width:1.35em;height:1.35em}
 
 footer{padding:44px 5vw;text-align:center;color:var(--muted);font:400 13px/1.6 var(--mono);border-top:1px solid var(--line)}
 
+/* FOrmation taille réduite */
+#formations{padding:44px 0}               /* au lieu de 72px */
+#formations .card{padding:16px 20px;margin-bottom:12px}
+#formations .card-head{padding-bottom:8px;margin-bottom:6px}
+#formations .card-head h3{font-size:1.1rem}
+#formations .org{font-size:13.5px;margin-top:2px}
+#formations .about,
+#formations p,
+#formations li{font-size:14px;line-height:1.55}
+#formations h2{margin-bottom:1.1rem}
 /* Apparition douce */
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .55s var(--ease),transform .55s var(--ease)}
 .reveal.visible{opacity:1;transform:none}
