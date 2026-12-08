@@ -253,3 +253,10 @@ footer{padding:44px 5vw;text-align:center;color:var(--muted);font:400 13px/1.6 v
   .duo{grid-template-columns:1fr;width:auto;left:0;transform:none}
   .duo section{padding:52px 0}
 }
+/* ---- Projet CyberV : captures + pastilles techniques ---- */
+.shots{display:flex;flex-wrap:wrap;justify-content:center;gap:24px;margin:18px 0 8px}
+.shots figure{margin:0;flex:0 1 240px;text-align:center}
+.shots img{display:block;width:100%;height:auto;border-radius:22px;border:1px solid var(--line);box-shadow:0 18px 40px -20px rgba(28,31,38,.45)}
+.shots figcaption{margin-top:8px;font:500 12px/1.4 var(--mono);letter-spacing:.06em;color:var(--muted)}
+p.stack{display:flex;flex-wrap:wrap;gap:8px;max-width:none;margin:.4rem 0 1rem}
+p.stack span{padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--accent-soft);font-size:13.5px;font-weight:600;color:var(--ink)}
